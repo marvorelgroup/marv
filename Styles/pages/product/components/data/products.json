@@ -1,0 +1,41 @@
+[
+  {
+    "id": "p1",
+    "slug": "samsung-a54",
+    "name": "Samsung Galaxy A54 (New)",
+    "price": 195000,
+    "stock": 12,
+    "condition": "new",
+    "images": [
+      "https://via.placeholder.com/600x400?text=Samsung+A54",
+      "https://via.placeholder.com/600x400?text=Samsung+A54+2"
+    ],
+    "description": "Samsung Galaxy A54 - reliable performance, great camera. Genuine product from Marvorel."
+  },
+  {
+    "id": "p2",
+    "slug": "iphone-11-used",
+    "name": "iPhone 11 (Fairly Used)",
+    "price": 180000,
+    "stock": 4,
+    "condition": "fairly used",
+    "images": [
+      "https://via.placeholder.com/600x400?text=iPhone+11",
+      "https://via.placeholder.com/600x400?text=iPhone+11+2"
+    ],
+    "description": "iPhone 11 in good condition. Tested and guaranteed authentic."
+  },
+  {
+    "id": "p3",
+    "slug": "powerbank-10000mah",
+    "name": "10000mAh Power Bank",
+    "price": 8500,
+    "stock": 30,
+    "condition": "new",
+    "images": [
+      "https://via.placeholder.com/600x400?text=Power+Bank",
+      "https://via.placeholder.com/600x400?text=Power+Bank+2"
+    ],
+    "description": "Compact 10000mAh power bank — fast charging and portable."
+  }
+]
